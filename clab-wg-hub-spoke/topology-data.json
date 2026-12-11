@@ -6,7 +6,7 @@
       "prefix": "clab",
       "mgmt": {
         "network": "clab",
-        "bridge": "br-0cc158d26331",
+        "bridge": "br-fd619c9f2020",
         "ipv4-subnet": "172.20.20.0/24",
         "ipv4-gw": "172.20.20.1",
         "ipv6-subnet": "3fff:172:20:20::/64",
@@ -37,7 +37,9 @@
       "mgmt-ipv6-prefix-length": 64,
       "mac-address": "",
       "labels": {
-        "clab-mgmt-net-bridge": "br-0cc158d26331",
+        "clab-git-branch": "main",
+        "clab-git-hash": "e8d9828",
+        "clab-mgmt-net-bridge": "br-fd619c9f2020",
         "clab-node-group": "",
         "clab-node-kind": "linux",
         "clab-node-lab-dir": "/home/aj/Documents/school/network-design/labs/Wireguard-VPN/clab-wg-hub-spoke/branch-east",
@@ -68,7 +70,9 @@
       "mgmt-ipv6-prefix-length": 64,
       "mac-address": "",
       "labels": {
-        "clab-mgmt-net-bridge": "br-0cc158d26331",
+        "clab-git-branch": "main",
+        "clab-git-hash": "e8d9828",
+        "clab-mgmt-net-bridge": "br-fd619c9f2020",
         "clab-node-group": "",
         "clab-node-kind": "linux",
         "clab-node-lab-dir": "/home/aj/Documents/school/network-design/labs/Wireguard-VPN/clab-wg-hub-spoke/branch-west",
@@ -99,7 +103,9 @@
       "mgmt-ipv6-prefix-length": 64,
       "mac-address": "",
       "labels": {
-        "clab-mgmt-net-bridge": "br-0cc158d26331",
+        "clab-git-branch": "main",
+        "clab-git-hash": "e8d9828",
+        "clab-mgmt-net-bridge": "br-fd619c9f2020",
         "clab-node-group": "",
         "clab-node-kind": "linux",
         "clab-node-lab-dir": "/home/aj/Documents/school/network-design/labs/Wireguard-VPN/clab-wg-hub-spoke/host-east",
@@ -130,7 +136,9 @@
       "mgmt-ipv6-prefix-length": 64,
       "mac-address": "",
       "labels": {
-        "clab-mgmt-net-bridge": "br-0cc158d26331",
+        "clab-git-branch": "main",
+        "clab-git-hash": "e8d9828",
+        "clab-mgmt-net-bridge": "br-fd619c9f2020",
         "clab-node-group": "",
         "clab-node-kind": "linux",
         "clab-node-lab-dir": "/home/aj/Documents/school/network-design/labs/Wireguard-VPN/clab-wg-hub-spoke/host-west",
@@ -161,7 +169,9 @@
       "mgmt-ipv6-prefix-length": 64,
       "mac-address": "",
       "labels": {
-        "clab-mgmt-net-bridge": "br-0cc158d26331",
+        "clab-git-branch": "main",
+        "clab-git-hash": "e8d9828",
+        "clab-mgmt-net-bridge": "br-fd619c9f2020",
         "clab-node-group": "",
         "clab-node-kind": "linux",
         "clab-node-lab-dir": "/home/aj/Documents/school/network-design/labs/Wireguard-VPN/clab-wg-hub-spoke/hq-gw",
@@ -192,7 +202,9 @@
       "mgmt-ipv6-prefix-length": 64,
       "mac-address": "",
       "labels": {
-        "clab-mgmt-net-bridge": "br-0cc158d26331",
+        "clab-git-branch": "main",
+        "clab-git-hash": "e8d9828",
+        "clab-mgmt-net-bridge": "br-fd619c9f2020",
         "clab-node-group": "",
         "clab-node-kind": "linux",
         "clab-node-lab-dir": "/home/aj/Documents/school/network-design/labs/Wireguard-VPN/clab-wg-hub-spoke/hq-server",
@@ -223,7 +235,9 @@
       "mgmt-ipv6-prefix-length": 64,
       "mac-address": "",
       "labels": {
-        "clab-mgmt-net-bridge": "br-0cc158d26331",
+        "clab-git-branch": "main",
+        "clab-git-hash": "e8d9828",
+        "clab-mgmt-net-bridge": "br-fd619c9f2020",
         "clab-node-group": "",
         "clab-node-kind": "linux",
         "clab-node-lab-dir": "/home/aj/Documents/school/network-design/labs/Wireguard-VPN/clab-wg-hub-spoke/isp",
@@ -244,13 +258,13 @@
         "a": {
           "node": "hq-server",
           "interface": "eth1",
-          "mac": "aa:c1:ab:b3:b5:67",
+          "mac": "aa:c1:ab:e0:7e:02",
           "peer": "z"
         },
         "z": {
           "node": "hq-gw",
           "interface": "eth1",
-          "mac": "aa:c1:ab:a6:c4:3c",
+          "mac": "aa:c1:ab:38:bb:d3",
           "peer": "a"
         }
       }
@@ -260,13 +274,13 @@
         "a": {
           "node": "hq-gw",
           "interface": "eth2",
-          "mac": "aa:c1:ab:07:fb:15",
+          "mac": "aa:c1:ab:75:d4:47",
           "peer": "z"
         },
         "z": {
           "node": "isp",
           "interface": "eth1",
-          "mac": "aa:c1:ab:95:5a:43",
+          "mac": "aa:c1:ab:24:a8:05",
           "peer": "a"
         }
       }
@@ -276,13 +290,13 @@
         "a": {
           "node": "isp",
           "interface": "eth2",
-          "mac": "aa:c1:ab:16:e6:39",
+          "mac": "aa:c1:ab:f2:12:7f",
           "peer": "z"
         },
         "z": {
           "node": "branch-east",
           "interface": "eth2",
-          "mac": "aa:c1:ab:c3:f9:e7",
+          "mac": "aa:c1:ab:a7:2f:f0",
           "peer": "a"
         }
       }
@@ -292,13 +306,13 @@
         "a": {
           "node": "isp",
           "interface": "eth3",
-          "mac": "aa:c1:ab:f5:f1:8d",
+          "mac": "aa:c1:ab:84:11:bf",
           "peer": "z"
         },
         "z": {
           "node": "branch-west",
           "interface": "eth2",
-          "mac": "aa:c1:ab:18:b7:e2",
+          "mac": "aa:c1:ab:49:d7:be",
           "peer": "a"
         }
       }
@@ -308,13 +322,13 @@
         "a": {
           "node": "branch-east",
           "interface": "eth1",
-          "mac": "aa:c1:ab:51:e6:79",
+          "mac": "aa:c1:ab:13:5b:94",
           "peer": "z"
         },
         "z": {
           "node": "host-east",
           "interface": "eth1",
-          "mac": "aa:c1:ab:8c:e4:5f",
+          "mac": "aa:c1:ab:a7:b7:0b",
           "peer": "a"
         }
       }
@@ -324,13 +338,13 @@
         "a": {
           "node": "branch-west",
           "interface": "eth1",
-          "mac": "aa:c1:ab:95:30:51",
+          "mac": "aa:c1:ab:97:59:81",
           "peer": "z"
         },
         "z": {
           "node": "host-west",
           "interface": "eth1",
-          "mac": "aa:c1:ab:67:84:5e",
+          "mac": "aa:c1:ab:ad:11:94",
           "peer": "a"
         }
       }
