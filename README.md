@@ -48,3 +48,9 @@ docker exec -it clab-wg-hub-spoke-host-west traceroute -n -w 1 10.10.0.100
  ```
 
   - Expected Output: 2 packets transmitted, 0 packets received, 100% packet loss
+
+## Cleanup
+
+```
+sudo clab destroy -t lab.clab.yml
+```
