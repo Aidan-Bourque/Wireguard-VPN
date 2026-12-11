@@ -3,7 +3,6 @@
 ## Deploy
 
 ```
-mkdir keys
 sudo containerlab deploy -t lab.clab.yml
 ```
 
@@ -52,5 +51,5 @@ docker exec -it clab-wg-hub-spoke-host-west traceroute -n -w 1 10.10.0.100
 ## Cleanup
 
 ```
-sudo clab destroy -t lab.clab.yml
+sudo clab destroy -t lab.clab.yml --cleanup
 ```
